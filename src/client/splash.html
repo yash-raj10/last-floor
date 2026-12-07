@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" type="text/css" href="splash.css" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, width=device-width, height=device-height, user-scalable=0"
+    />
+    <title>Last Floor</title>
+  </head>
+  <body>
+    <div class="poster"></div>
+    <div class="fade"></div>
+    <main class="card">
+      <header>
+        <h1 class="title">LAST FLOOR</h1>
+        <p class="day" id="day">Daily tower</p>
+        <p class="twist" id="twist">The water is rising. Get to the chopper.</p>
+      </header>
+      <section class="board" id="board" hidden>
+        <h2>🏆 All-time survivors</h2>
+        <div class="row head"><span>#</span><span>Player</span><span>Level</span><span>Time</span></div>
+        <ol id="rows"></ol>
+      </section>
+      <footer>
+        <p class="me" id="me"></p>
+        <button class="play" id="start-button">▶ PLAY</button>
+        <p class="hint" id="hint">Climb highest, fastest. Every run counts.</p>
+      </footer>
+    </main>
+    <script type="module" src="splash.ts" defer></script>
+  </body>
+</html>
