@@ -110,6 +110,8 @@ Every day has a **twist**, the same for everyone, rotating in this order:
 | 🦇 Swarm | Twice the flyers guard every ladder |
 | 🌑 Blackout | The power is out: you only see a circle around you |
 
+![The five daily twists: Glass Cannon, Crumbling Tower, Flash Flood, Swarm and Blackout](docs/daily-twists.png)
+
 The **tower layout** (ladders, cracks, creature positions) and the **upgrade offers** are generated from the day, so everyone climbs the same tower each day. The day number counts from Day #1 on December 1.
 
 ## Leaderboard, streaks and stars
