@@ -6,31 +6,6 @@
 
 **Play it:** [r/LastFloorGame](https://www.reddit.com/r/LastFloorGame/)
 
----
-
-## Contents
-
-- [The goal](#the-goal)
-- [How a run works](#how-a-run-works)
-- [Controls](#controls)
-- [Creatures and bosses](#creatures-and-bosses)
-- [Hazards](#hazards)
-- [Combat](#combat)
-- [Supply crates (upgrades)](#supply-crates-upgrades)
-- [How a run ends](#how-a-run-ends)
-- [Scoring](#scoring)
-- [Daily challenge](#daily-challenge)
-- [Leaderboard, streaks and stars](#leaderboard-streaks-and-stars)
-- [Diamonds and the Wardrobe](#diamonds-and-the-wardrobe)
-- [Practice mode](#practice-mode)
-- [Presentation](#presentation)
-- [Tech and project structure](#tech-and-project-structure)
-- [Running it yourself](#running-it-yourself)
-
----
-
-## The goal
-
 Climb from **Level 1** to the **rooftop helipad (Level 10)**, defeat **the Beast**, and grab the **rescue chopper's rope**. Do it as fast as you can, without drowning or being overrun.
 
 ## How a run works
@@ -155,18 +130,6 @@ The **tower layout** (ladders, cracks, creature positions) and the **upgrade off
 | Scarves | Hats |
 |---|---|
 | Red (free), Gold 60, Toxic 120, Violet 180, Ghost 250 | Rescue Cap 80, Hard Hat 150, Beast Crown 400 |
-
-## Practice mode
-
-On the menu press **B** (laptop) or **tap the LAST FLOOR title five times** (phone). You start on **Level 9** with a typical set of upgrades: one flyer guards the last ladder, then the rooftop fight. **Practice runs don't save scores or earn diamonds.**
-
-## Presentation
-
-- **Everything drawn in code:** stickman poses, creatures, the cracked tower, storm skyline, fire glows, embers, rain, flood and the chopper are all generated on canvas. No image files except the feed poster (a captured game frame).
-- **Sharp on every screen:** renders at the device's real pixel density, art drawn at 2×.
-- **All sound synthesized** with Web Audio: hits, kicks, splats, diamond chimes, cracks, thunder, the Beast's roar and slam, the chopper rotor, plus menu, climb and boss music. No audio files.
-- **Montserrat** typography, bundled with the app.
-- **Juice:** screen shake, hit sparks, dust puffs, kick trails, landing squash, flickering lamps and lightning.
 
 ## Tech and project structure
 
